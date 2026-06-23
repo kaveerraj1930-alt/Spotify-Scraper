@@ -1,0 +1,21 @@
+# Google Cloud Platform Credentials
+service_account.json
+credentials.json
+phase_2/service_account.json
+phase_2/credentials.json
+
+# Python environment & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+.env
+
+# OS / Editor files
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
